@@ -1,0 +1,60 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/heatmap"
+@rendermode InteractiveAuto
+
+<PageTitle>HeatMap Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">HeatMap Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor HeatMap charts — gradient palettes, smooth gradient blending, custom cell content, scale normalization, and label positioning.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudHeatMap</code> component renders a grid of colored cells. Cell colors interpolate between palette colors based on data values. Supports 1-5 color palettes, smooth gradients, custom cell content, and configurable axis labels.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal heatmap example will be added in Epic 6.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartPalette</code></td><td><code>string[]</code></td><td><code>Theme colors</code></td><td>1-5 colors for gradient interpolation</td></tr>
+        <tr><td><code>EnableSmoothGradient</code></td><td><code>bool</code></td><td><code>false</code></td><td>Seamless color blending between cells</td></tr>
+        <tr><td><code>ShowLabels</code></td><td><code>bool</code></td><td><code>true</code></td><td>Show value labels inside cells</td></tr>
+        <tr><td><code>ShowToolTips</code></td><td><code>bool</code></td><td><code>true</code></td><td>Show tooltips on hover</td></tr>
+        <tr><td><code>ValueFormatString</code></td><td><code>string</code></td><td><code>null</code></td><td>Format string for cell values</td></tr>
+        <tr><td><code>XAxisLabelPosition</code></td><td><code>HeatMapLabelPosition</code></td><td><code>Bottom</code></td><td>X axis label position</td></tr>
+        <tr><td><code>YAxisLabelPosition</code></td><td><code>HeatMapLabelPosition</code></td><td><code>Left</code></td><td>Y axis label position</td></tr>
+        <tr><td><code>MinValue</code></td><td><code>double?</code></td><td><code>null</code></td><td>Override minimum scale value</td></tr>
+        <tr><td><code>MaxValue</code></td><td><code>double?</code></td><td><code>null</code></td><td>Override maximum scale value</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Gradient Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Gradient Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Gradient palette and smooth gradient examples will be added in Epic 6.</MudText>
+
+@* === Custom Cells === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Custom Cells</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">MudHeatMapCell with custom content examples will be added in Epic 6.</MudText>
+
+@* === Scale Control === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Scale Control</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">MinValue/MaxValue normalization examples will be added in Epic 6.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 6.</MudText>

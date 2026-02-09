@@ -1,0 +1,65 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/line"
+@rendermode InteractiveAuto
+
+<PageTitle>Line Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Line Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor Line charts — interpolation modes, stroke width, area fills, data markers, series visibility, and CSS gradient techniques.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudChart</code> with <code>ChartType.Line</code> renders SVG paths for each series. Line charts support four interpolation modes, area fills, data markers, and series toggling via legend checkboxes.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal line chart example will be added in Epic 4.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartType</code></td><td><code>ChartType</code></td><td><code>—</code></td><td>Set to <code>ChartType.Line</code></td></tr>
+        <tr><td><code>ChartSeries</code></td><td><code>List&lt;ChartSeries&gt;</code></td><td><code>null</code></td><td>Data series with Name and Data array</td></tr>
+        <tr><td><code>XAxisLabels</code></td><td><code>string[]</code></td><td><code>null</code></td><td>Labels displayed on the X axis</td></tr>
+        <tr><td><code>InterpolationOption</code></td><td><code>InterpolationOption</code></td><td><code>Straight</code></td><td>Curve interpolation: Straight, NaturalSpline, EndSlope, Periodic</td></tr>
+        <tr><td><code>LineStrokeWidth</code></td><td><code>double</code></td><td><code>3</code></td><td>Stroke width of lines (1-10)</td></tr>
+        <tr><td><code>LineDisplayType</code></td><td><code>LineDisplayType</code></td><td><code>Line</code></td><td>Display as Line or Area (filled)</td></tr>
+        <tr><td><code>ShowDataMarkers</code></td><td><code>bool</code></td><td><code>false</code></td><td>Show data point markers on lines</td></tr>
+        <tr><td><code>CanHideSeries</code></td><td><code>bool</code></td><td><code>false</code></td><td>Allow toggling series via legend checkboxes</td></tr>
+        <tr><td><code>YAxisTicks</code></td><td><code>int?</code></td><td><code>null</code></td><td>Number of Y axis tick marks</td></tr>
+        <tr><td><code>YAxisFormat</code></td><td><code>string</code></td><td><code>null</code></td><td>Format string for Y axis values (e.g. "c2")</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Color Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Color Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Line color palette examples will be added in Epic 4.</MudText>
+
+@* === Interpolation & Display Types === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Interpolation & Display Types</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Side-by-side interpolation mode comparison and area fill examples will be added in Epic 4.</MudText>
+
+@* === Data Markers & Series Visibility === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Data Markers & Series Visibility</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Data markers, CanHideSeries, and tooltip format examples will be added in Epic 4.</MudText>
+
+@* === CSS Overrides === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">CSS Overrides</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">CSS gradient fills and SVG path styling examples will be added in Epic 4.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 4.</MudText>

@@ -1,0 +1,65 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/timeseries"
+@rendermode InteractiveAuto
+
+<PageTitle>Time Series Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Time Series Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor Time Series charts — time label spacing, area fills, data markers, tooltip formatting, grid lines, and CSS label styling.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudTimeSeriesChart</code> renders time-based line/area charts. Data uses <code>TimeSeriesChartSeries</code> with <code>TimeValue</code> records containing <code>DateTime</code> and <code>Value</code> properties. Supports configurable time label spacing, rounding, and custom tooltip formats.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal time series example will be added in Epic 7.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartSeries</code></td><td><code>List&lt;TimeSeriesChartSeries&gt;</code></td><td><code>null</code></td><td>Time series data</td></tr>
+        <tr><td><code>TimeLabelSpacing</code></td><td><code>TimeSpan</code></td><td><code>—</code></td><td>Spacing between time labels on X axis</td></tr>
+        <tr><td><code>LineDisplayType</code></td><td><code>LineDisplayType</code></td><td><code>Line</code></td><td>Per-series display as Line or Area</td></tr>
+        <tr><td><code>ShowDataMarkers</code></td><td><code>bool</code></td><td><code>false</code></td><td>Show data point markers</td></tr>
+        <tr><td><code>DataMarkerTooltipTimeLabelFormat</code></td><td><code>string</code></td><td><code>null</code></td><td>DateTime format for tooltip time labels</td></tr>
+        <tr><td><code>DataMarkerTooltipTitleFormat</code></td><td><code>string</code></td><td><code>null</code></td><td>Format for tooltip title text</td></tr>
+        <tr><td><code>YAxisLines</code></td><td><code>int</code></td><td><code>5</code></td><td>Number of horizontal grid lines</td></tr>
+        <tr><td><code>XAxisLines</code></td><td><code>int</code></td><td><code>0</code></td><td>Number of vertical grid lines</td></tr>
+        <tr><td><code>YAxisRequireZeroPoint</code></td><td><code>bool</code></td><td><code>true</code></td><td>Force Y axis to include zero</td></tr>
+        <tr><td><code>MaxNumYAxisTicks</code></td><td><code>int</code></td><td><code>10</code></td><td>Maximum Y axis tick count</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Time Label Configuration === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Time Label Configuration</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">TimeLabelSpacing and rounding examples will be added in Epic 7.</MudText>
+
+@* === Area Fills & Markers === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Area Fills & Markers</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Area display type and data marker examples will be added in Epic 7.</MudText>
+
+@* === Grid Lines === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Grid Lines</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">YAxisLines, XAxisLines, and grid configuration examples will be added in Epic 7.</MudText>
+
+@* === CSS Label Styling === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">CSS Label Styling</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Label font size CSS customization examples will be added in Epic 7.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 7.</MudText>

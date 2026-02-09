@@ -1,0 +1,63 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/sankey"
+@rendermode InteractiveAuto
+
+<PageTitle>Sankey Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Sankey Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor Sankey charts — node styling, edge opacity, hover highlighting, labels, and flow visualization.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudSankeyChart</code> visualizes flow between nodes using SVG paths. Configure node width, edge opacity, label sizing, hover highlighting, and more via <code>NodeChartOptions</code>.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal Sankey chart example will be added in Epic 7.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>Nodes</code></td><td><code>List&lt;SankeyNode&gt;</code></td><td><code>null</code></td><td>Nodes in the Sankey diagram</td></tr>
+        <tr><td><code>Edges</code></td><td><code>List&lt;SankeyEdge&gt;</code></td><td><code>null</code></td><td>Edges connecting nodes</td></tr>
+        <tr><td><code>NodeWidth</code></td><td><code>int</code></td><td><code>20</code></td><td>Width of node rectangles in pixels</td></tr>
+        <tr><td><code>EdgeOpacity</code></td><td><code>double</code></td><td><code>0.4</code></td><td>Opacity of edge paths (0-1)</td></tr>
+        <tr><td><code>HighlightOnHover</code></td><td><code>bool</code></td><td><code>true</code></td><td>Highlight connected nodes/edges on hover</td></tr>
+        <tr><td><code>HighlightColor</code></td><td><code>MudColor</code></td><td><code>null</code></td><td>Color for hover highlighting</td></tr>
+        <tr><td><code>LabelFontSize</code></td><td><code>int</code></td><td><code>12</code></td><td>Font size for node labels</td></tr>
+        <tr><td><code>LabelPadding</code></td><td><code>int</code></td><td><code>6</code></td><td>Padding between node and label</td></tr>
+        <tr><td><code>ShowEdgeLabels</code></td><td><code>bool</code></td><td><code>false</code></td><td>Show value labels on edges</td></tr>
+        <tr><td><code>ShowNodeValues</code></td><td><code>bool</code></td><td><code>false</code></td><td>Show total value on nodes</td></tr>
+        <tr><td><code>MinVerticalSpacing</code></td><td><code>int</code></td><td><code>10</code></td><td>Minimum vertical spacing between nodes</td></tr>
+        <tr><td><code>OrderNodesByValue</code></td><td><code>bool</code></td><td><code>false</code></td><td>Order nodes by descending value</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Node Styling === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Node Styling</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Node width, spacing, and ordering examples will be added in Epic 7.</MudText>
+
+@* === Edge Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Edge Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Edge opacity and highlighting examples will be added in Epic 7.</MudText>
+
+@* === Label Configuration === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Label Configuration</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Label font size, padding, and edge/node labels examples will be added in Epic 7.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 7.</MudText>

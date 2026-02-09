@@ -1,0 +1,124 @@
+is_global = true
+build_property.MudDebugAnalyzer = 
+build_property.MudAllowedAttributePattern = 
+build_property.MudAllowedAttributeList = 
+build_property.TargetFramework = net9.0
+build_property.TargetPlatformMinVersion = 
+build_property.UsingMicrosoftNETSdkWeb = true
+build_property.ProjectTypeGuids = 
+build_property.InvariantGlobalization = 
+build_property.PlatformNeutralAssembly = 
+build_property.EnforceExtendedAnalyzerRules = 
+build_property._SupportedPlatformList = Linux,macOS,Windows
+build_property.RootNamespace = MudBlazor.Charts
+build_property.RootNamespace = MudBlazor.Charts
+build_property.ProjectDir = C:\Users\itsichlis001\Code\MudBlazor.Charts\src\MudBlazor.Charts\MudBlazor.Charts\
+build_property.EnableComHosting = 
+build_property.EnableGeneratedComInterfaceComImportInterop = 
+build_property.RazorLangVersion = 9.0
+build_property.SupportLocalizedComponentNames = 
+build_property.GenerateRazorMetadataSourceChecksumAttributes = 
+build_property.MSBuildProjectDirectory = C:\Users\itsichlis001\Code\MudBlazor.Charts\src\MudBlazor.Charts\MudBlazor.Charts
+build_property._RazorSourceGeneratorDebug = 
+build_property.EffectiveAnalysisLevelStyle = 9.0
+build_property.EnableCodeStyleSeverity = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/App.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xBcHAucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/BrandPaletteExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcQnJhbmRQYWxldHRlRXhhbXBsZS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/CrossChartPaletteExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcQ3Jvc3NDaGFydFBhbGV0dGVFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/DarkModeExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcRGFya01vZGVFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/ResponsiveGridExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcUmVzcG9uc2l2ZUdyaWRFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/ThemeSwitchExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcVGhlbWVTd2l0Y2hFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Layout/MainLayout.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTWFpbkxheW91dC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Layout/NavMenu.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xMYXlvdXRcTmF2TWVudS5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/BarChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcQmFyQ2hhcnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/DonutChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcRG9udXRDaGFydC5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/HeatMapChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcSGVhdE1hcENoYXJ0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/LineChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcTGluZUNoYXJ0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/PieChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcUGllQ2hhcnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/SankeyChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcU2Fua2V5Q2hhcnQucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/StackedBarChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcU3RhY2tlZEJhckNoYXJ0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Charts/TimeSeriesChart.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDaGFydHNcVGltZVNlcmllc0NoYXJ0LnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/CrossCutting/ChartOptionsReference.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDcm9zc0N1dHRpbmdcQ2hhcnRPcHRpb25zUmVmZXJlbmNlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/CrossCutting/CssClassReference.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDcm9zc0N1dHRpbmdcQ3NzQ2xhc3NSZWZlcmVuY2UucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/CrossCutting/ResponsiveSizing.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDcm9zc0N1dHRpbmdcUmVzcG9uc2l2ZVNpemluZy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/CrossCutting/ThemeIntegration.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xDcm9zc0N1dHRpbmdcVGhlbWVJbnRlZ3JhdGlvbi5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Error.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xFcnJvci5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Pages/Home.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xQYWdlc1xIb21lLnJhem9y
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Routes.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xSb3V0ZXMucmF6b3I=
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/_Imports.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xfSW1wb3J0cy5yYXpvcg==
+build_metadata.AdditionalFiles.CssScope = 
+
+[C:/Users/itsichlis001/Code/MudBlazor.Charts/src/MudBlazor.Charts/MudBlazor.Charts/Components/Examples/CrossCutting/GlobalCssOverrideExample.razor]
+build_metadata.AdditionalFiles.TargetPath = Q29tcG9uZW50c1xFeGFtcGxlc1xDcm9zc0N1dHRpbmdcR2xvYmFsQ3NzT3ZlcnJpZGVFeGFtcGxlLnJhem9y
+build_metadata.AdditionalFiles.CssScope = b-epxq9bzadf

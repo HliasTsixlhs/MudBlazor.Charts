@@ -1,0 +1,72 @@
+@* Verified against MudBlazor 8.x *@
+@* Demonstrates responsive chart layouts using MudGrid, MudPaper, and MudCard *@
+
+<MudPaper Class="pa-4 ma-2">
+    <MudText Typo="Typo.h6">Responsive Grid Layout</MudText>
+    <MudText Typo="Typo.body2" Class="mb-4">
+        Embed charts in <code>MudGrid</code> with <code>MudItem</code> breakpoints. Charts use <code>Width="100%"</code> to fill their container and adapt to screen size.
+    </MudText>
+
+    <MudGrid>
+        <MudItem xs="12" md="6">
+            <MudPaper Class="pa-4" Elevation="2">
+                <MudText Typo="Typo.subtitle2" Class="mb-2">Sales by Region (Bar)</MudText>
+                <MudChart ChartType="ChartType.Bar"
+                          ChartSeries="@_barSeries"
+                          XAxisLabels="@_barLabels"
+                          Width="100%"
+                          Height="250px" />
+            </MudPaper>
+        </MudItem>
+
+        <MudItem xs="12" md="6">
+            <MudPaper Class="pa-4" Elevation="2">
+                <MudText Typo="Typo.subtitle2" Class="mb-2">Market Share (Pie)</MudText>
+                <MudChart ChartType="ChartType.Pie"
+                          InputData="@_pieData"
+                          InputLabels="@_pieLabels"
+                          Width="100%"
+                          Height="250px" />
+            </MudPaper>
+        </MudItem>
+
+        <MudItem xs="12">
+            <MudCard Elevation="2">
+                <MudCardContent>
+                    <MudText Typo="Typo.subtitle2" Class="mb-2">Monthly Trend (Line — Full Width)</MudText>
+                    <MudChart ChartType="ChartType.Line"
+                              ChartSeries="@_lineSeries"
+                              XAxisLabels="@_lineLabels"
+                              Width="100%"
+                              Height="250px" />
+                </MudCardContent>
+            </MudCard>
+        </MudItem>
+    </MudGrid>
+
+    <MudAlert Severity="Severity.Info" Class="mt-4" Dense="true">
+        Use <code>Width="100%"</code> on charts so they fill their parent container.
+        Combine with <code>MudItem xs="12" md="6"</code> for two-column layouts on medium+ screens.
+    </MudAlert>
+</MudPaper>
+
+@code {
+    // Bar chart data
+    private readonly List<ChartSeries> _barSeries = new()
+    {
+        new ChartSeries { Name = "Revenue", Data = new double[] { 90, 120, 75, 110 } }
+    };
+    private readonly string[] _barLabels = { "North", "South", "East", "West" };
+
+    // Pie chart data
+    private readonly double[] _pieData = { 40, 30, 20, 10 };
+    private readonly string[] _pieLabels = { "Chrome", "Firefox", "Safari", "Edge" };
+
+    // Line chart data
+    private readonly List<ChartSeries> _lineSeries = new()
+    {
+        new ChartSeries { Name = "2024", Data = new double[] { 40, 55, 65, 70, 80, 95, 110, 105, 115, 130, 140, 155 } },
+        new ChartSeries { Name = "2025", Data = new double[] { 50, 60, 75, 85, 90, 100, 120, 115, 125, 145, 160, 170 } }
+    };
+    private readonly string[] _lineLabels = { "Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug", "Sep", "Oct", "Nov", "Dec" };
+}

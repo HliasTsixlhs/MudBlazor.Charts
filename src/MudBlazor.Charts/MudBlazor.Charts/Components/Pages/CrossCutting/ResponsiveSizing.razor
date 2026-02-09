@@ -1,0 +1,97 @@
+@* Verified against MudBlazor 8.x *@
+@page "/topics/responsive-sizing"
+@rendermode InteractiveAuto
+
+<PageTitle>Responsive Sizing - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Responsive Sizing & Layout</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Make MudBlazor charts responsive using percentage widths, MudGrid layouts, and MudPaper/MudCard containers. Includes techniques for adapting charts to different screen sizes.
+</MudText>
+
+@* === Percentage vs Fixed Widths === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Percentage vs. Fixed Widths</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    MudBlazor charts accept <code>Width</code> and <code>Height</code> as CSS strings. For responsive layouts, use percentage widths.
+</MudText>
+
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true" Class="mb-4">
+    <thead>
+        <tr>
+            <th>Approach</th>
+            <th>Width Value</th>
+            <th>When to Use</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><b>Percentage (recommended)</b></td>
+            <td><code>Width="100%"</code></td>
+            <td>Chart fills its parent container. Resizes with the page.</td>
+        </tr>
+        <tr>
+            <td>Fixed pixels</td>
+            <td><code>Width="600px"</code></td>
+            <td>Chart has exact width. May overflow on small screens.</td>
+        </tr>
+        <tr>
+            <td>Default</td>
+            <td><code>Width="80%"</code></td>
+            <td>MudBlazor's default. Usually fine but can leave dead space.</td>
+        </tr>
+    </tbody>
+</MudSimpleTable>
+
+<MudPaper Class="pa-3 mb-4" Elevation="0" Style="background-color: var(--mud-palette-background-gray);">
+    <pre><code>&lt;!-- Responsive: fills parent container --&gt;
+&lt;MudChart Width="100%" Height="300px" ... /&gt;
+
+&lt;!-- Fixed: exact size, may overflow on mobile --&gt;
+&lt;MudChart Width="600px" Height="400px" ... /&gt;</code></pre>
+</MudPaper>
+
+@* === MudGrid Layout === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">MudGrid Layout</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Use <code>MudGrid</code> and <code>MudItem</code> with responsive breakpoints to create multi-chart layouts. Charts stack vertically on mobile and display side-by-side on larger screens.
+</MudText>
+
+<MudBlazor.Charts.Components.Examples.CrossCutting.ResponsiveGridExample />
+
+@* === Container Wrapping === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Container Wrapping</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Wrap charts in <code>MudPaper</code> or <code>MudCard</code> for consistent elevation, padding, and spacing:
+</MudText>
+
+<MudPaper Class="pa-3 mb-4" Elevation="0" Style="background-color: var(--mud-palette-background-gray);">
+    <pre><code>&lt;!-- MudPaper wrapper with padding and elevation --&gt;
+&lt;MudPaper Class="pa-4" Elevation="2"&gt;
+    &lt;MudText Typo="Typo.subtitle2" Class="mb-2"&gt;Chart Title&lt;/MudText&gt;
+    &lt;MudChart Width="100%" Height="250px" ... /&gt;
+&lt;/MudPaper&gt;
+
+&lt;!-- MudCard wrapper with header --&gt;
+&lt;MudCard Elevation="2"&gt;
+    &lt;MudCardHeader&gt;
+        &lt;CardHeaderContent&gt;
+            &lt;MudText Typo="Typo.h6"&gt;Chart Title&lt;/MudText&gt;
+        &lt;/CardHeaderContent&gt;
+    &lt;/MudCardHeader&gt;
+    &lt;MudCardContent&gt;
+        &lt;MudChart Width="100%" Height="250px" ... /&gt;
+    &lt;/MudCardContent&gt;
+&lt;/MudCard&gt;</code></pre>
+</MudPaper>
+
+<MudAlert Severity="Severity.Info" Class="mt-4 mb-4" Dense="true">
+    Use <code>Class="pa-4"</code> for consistent 16px padding. MudBlazor's spacing utilities: <code>pa-</code> (padding all), <code>ma-</code> (margin all), <code>mb-</code> (margin bottom).
+</MudAlert>
+
+@* === Dark Mode Reactivity === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Dark Mode Reactivity</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Charts should have appropriate contrast in both light and dark modes. Swap <code>ChartOptions.ChartPalette</code> when the theme changes:
+</MudText>
+
+<MudBlazor.Charts.Components.Examples.CrossCutting.DarkModeExample />

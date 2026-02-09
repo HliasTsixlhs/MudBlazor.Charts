@@ -1,0 +1,58 @@
+@* Verified against MudBlazor 8.x *@
+@* Demonstrates a self-contained dark/light mode toggle with chart reactivity *@
+
+<MudPaper Class="pa-4 ma-2">
+    <MudText Typo="Typo.h6">Dark Mode Reactivity</MudText>
+    <MudText Typo="Typo.body2" Class="mb-4">
+        This example has its own dark/light toggle to demonstrate how charts adapt.
+        In a real app, you'd use the app-level <code>MudThemeProvider</code>.
+    </MudText>
+
+    <MudStack Row="true" AlignItems="AlignItems.Center" Class="mb-4">
+        <MudText Typo="Typo.body2">Light</MudText>
+        <MudSwitch T="bool" @bind-Value="_isDark" Color="Color.Primary" />
+        <MudText Typo="Typo.body2">Dark</MudText>
+    </MudStack>
+
+    <MudPaper Class="pa-4" Elevation="1"
+              Style="@(_isDark ? "background-color: #1e1e1e; color: white;" : "")">
+        <MudChart ChartType="ChartType.Line"
+                  ChartSeries="@_series"
+                  XAxisLabels="@_labels"
+                  Width="100%"
+                  Height="250px"
+                  ChartOptions="@(_isDark ? _darkOptions : _lightOptions)" />
+    </MudPaper>
+
+    <MudAlert Severity="Severity.Info" Class="mt-4" Dense="true">
+        Swap <code>ChartOptions.ChartPalette</code> when the theme changes to use colors
+        that have good contrast against both light and dark backgrounds.
+    </MudAlert>
+</MudPaper>
+
+@code {
+    private bool _isDark;
+
+    // Light mode: darker colors for white background
+    private readonly ChartOptions _lightOptions = new()
+    {
+        ChartPalette = new[] { "#1565C0", "#C62828", "#2E7D32" },
+        YAxisTicks = 5
+    };
+
+    // Dark mode: brighter colors for dark background
+    private readonly ChartOptions _darkOptions = new()
+    {
+        ChartPalette = new[] { "#42A5F5", "#EF5350", "#66BB6A" },
+        YAxisTicks = 5
+    };
+
+    private readonly List<ChartSeries> _series = new()
+    {
+        new ChartSeries { Name = "Downloads", Data = new double[] { 100, 140, 120, 180, 160, 200 } },
+        new ChartSeries { Name = "Uploads", Data = new double[] { 60, 80, 70, 110, 90, 130 } },
+        new ChartSeries { Name = "Errors", Data = new double[] { 5, 12, 8, 15, 10, 7 } }
+    };
+
+    private readonly string[] _labels = { "Mon", "Tue", "Wed", "Thu", "Fri", "Sat" };
+}

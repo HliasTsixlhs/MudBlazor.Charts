@@ -1,0 +1,146 @@
+@page "/"
+
+<PageTitle>MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">MudBlazor Charts Customization Guide</MudText>
+<MudText Typo="Typo.subtitle1" Class="mb-6">
+    A comprehensive, example-driven guide for customizing all MudBlazor chart types — colors, labels, CSS overrides, SVG overlays, themes, and more.
+</MudText>
+
+<MudText Typo="Typo.body1" Class="mb-4">
+    Built against <b>MudBlazor 8.x</b> and <b>.NET 9</b>. Every example is self-contained, copy-paste ready, and verified to compile and render.
+</MudText>
+
+<MudDivider Class="my-4" />
+
+<MudText Typo="Typo.h5" GutterBottom="true">Chart Types</MudText>
+
+<MudGrid>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/bar")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.BarChart" Size="Size.Large" Color="Color.Primary" />
+                <MudText Typo="Typo.h6" Class="mt-2">Bar Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Colors, labels, CSS overrides, SVG overlays</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/line")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.ShowChart" Size="Size.Large" Color="Color.Secondary" />
+                <MudText Typo="Typo.h6" Class="mt-2">Line Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Interpolation, area fills, markers, tooltips</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/pie")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.PieChart" Size="Size.Large" Color="Color.Tertiary" />
+                <MudText Typo="Typo.h6" Class="mt-2">Pie Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Segment colors, legends, hover effects</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/donut")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.DonutLarge" Size="Size.Large" Color="Color.Info" />
+                <MudText Typo="Typo.h6" Class="mt-2">Donut Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Center content, legends, dynamic data</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/heatmap")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.GridOn" Size="Size.Large" Color="Color.Warning" />
+                <MudText Typo="Typo.h6" Class="mt-2">HeatMap Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Gradients, custom cells, scale control</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/sankey")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.AccountTree" Size="Size.Large" Color="Color.Success" />
+                <MudText Typo="Typo.h6" Class="mt-2">Sankey Chart</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Nodes, edges, labels, highlighting</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/stackedbar")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.StackedBarChart" Size="Size.Large" Color="Color.Error" />
+                <MudText Typo="Typo.h6" Class="mt-2">Stacked Bar</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Width ratios, colors, annotations</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="2" Class="cursor-pointer" @onclick='() => NavigateTo("charts/timeseries")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.Timeline" Size="Size.Large" Color="Color.Dark" />
+                <MudText Typo="Typo.h6" Class="mt-2">Time Series</MudText>
+                <MudText Typo="Typo.body2" Align="Align.Center">Time labels, area fills, markers, grid lines</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+</MudGrid>
+
+<MudDivider Class="my-6" />
+
+<MudText Typo="Typo.h5" GutterBottom="true">Cross-Cutting Topics</MudText>
+
+<MudGrid>
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="1" Class="cursor-pointer" @onclick='() => NavigateTo("topics/theme-integration")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.Palette" Size="Size.Large" />
+                <MudText Typo="Typo.subtitle1" Class="mt-2">Theme Integration</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="1" Class="cursor-pointer" @onclick='() => NavigateTo("topics/responsive-sizing")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.FitScreen" Size="Size.Large" />
+                <MudText Typo="Typo.subtitle1" Class="mt-2">Responsive Sizing</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="1" Class="cursor-pointer" @onclick='() => NavigateTo("topics/chartoptions-reference")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.Settings" Size="Size.Large" />
+                <MudText Typo="Typo.subtitle1" Class="mt-2">ChartOptions Reference</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+
+    <MudItem xs="12" sm="6" md="3">
+        <MudCard Elevation="1" Class="cursor-pointer" @onclick='() => NavigateTo("topics/css-class-reference")'>
+            <MudCardContent Class="d-flex flex-column align-center">
+                <MudIcon Icon="@Icons.Material.Filled.Css" Size="Size.Large" />
+                <MudText Typo="Typo.subtitle1" Class="mt-2">CSS Class Reference</MudText>
+            </MudCardContent>
+        </MudCard>
+    </MudItem>
+</MudGrid>
+
+@code {
+    [Inject] private NavigationManager Navigation { get; set; } = default!;
+
+    private void NavigateTo(string path) => Navigation.NavigateTo(path);
+}

@@ -1,0 +1,63 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/bar"
+@rendermode InteractiveAuto
+
+<PageTitle>Bar Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Bar Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Learn how to customize MudBlazor Bar charts — from basic color palettes and axis labels to advanced CSS overrides, SVG overlays, and interactive hover effects.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudChart</code> with <code>ChartType.Bar</code> renders vertical bars using SVG. Each series becomes a group of bars, and you control colors via <code>ChartOptions.ChartPalette</code>, axis labels via <code>XAxisLabels</code>, and advanced styling via CSS or <code>&lt;CustomGraphics&gt;</code>.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal bar chart with sample data. Examples will be added in Epic 3.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartType</code></td><td><code>ChartType</code></td><td><code>—</code></td><td>Set to <code>ChartType.Bar</code></td></tr>
+        <tr><td><code>ChartSeries</code></td><td><code>List&lt;ChartSeries&gt;</code></td><td><code>null</code></td><td>Data series with Name and Data array</td></tr>
+        <tr><td><code>XAxisLabels</code></td><td><code>string[]</code></td><td><code>null</code></td><td>Labels displayed on the X axis</td></tr>
+        <tr><td><code>ChartOptions</code></td><td><code>ChartOptions</code></td><td><code>new()</code></td><td>Shared chart options (palette, Y axis ticks, etc.)</td></tr>
+        <tr><td><code>Width</code></td><td><code>string</code></td><td><code>"80%"</code></td><td>Chart width (CSS value)</td></tr>
+        <tr><td><code>Height</code></td><td><code>string</code></td><td><code>"350px"</code></td><td>Chart height (CSS value)</td></tr>
+        <tr><td><code>SelectedIndex</code></td><td><code>int</code></td><td><code>-1</code></td><td>Index of selected data point</td></tr>
+        <tr><td><code>CanHideSeries</code></td><td><code>bool</code></td><td><code>false</code></td><td>Allow toggling series via legend</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Color Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Color Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Examples demonstrating ChartPalette, per-series colors, and CSS color overrides will be added in Epic 3.</MudText>
+
+@* === Text & Label Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Text & Label Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Axis label rotation, format strings, and label styling examples will be added in Epic 3.</MudText>
+
+@* === CSS Overrides === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">CSS Overrides</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">SVG bar styling, hover effects, gradients and shadows examples will be added in Epic 3.</MudText>
+
+@* === Advanced Techniques === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Advanced Techniques</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">CustomGraphics overlays, SVG annotations, and responsive sizing examples will be added in Epic 3.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples combining multiple customizations will be added in Epic 3.</MudText>

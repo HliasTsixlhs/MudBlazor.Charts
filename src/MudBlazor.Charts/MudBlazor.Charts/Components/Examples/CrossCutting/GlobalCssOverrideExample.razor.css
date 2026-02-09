@@ -1,0 +1,11 @@
+/* Target: Bar chart series — rounded corners and opacity */
+/* MudBlazor class: .mud-chart-serie */
+::deep .custom-chart-container .mud-chart-serie {
+    opacity: 0.85;
+    rx: 4;
+}
+
+/* Target: Legend text — bolder weight */
+::deep .custom-chart-container .mud-chart-legend-item text {
+    font-weight: 600;
+}

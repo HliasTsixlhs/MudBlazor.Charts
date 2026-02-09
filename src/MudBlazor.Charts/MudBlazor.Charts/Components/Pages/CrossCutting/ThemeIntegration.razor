@@ -1,0 +1,96 @@
+@* Verified against MudBlazor 8.x *@
+@page "/topics/theme-integration"
+@rendermode InteractiveAuto
+
+<PageTitle>Theme Integration - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Theme Integration</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Learn how MudBlazor themes affect chart colors and how to connect chart palettes to your application's theme. Includes dark/light mode switching and brand palette configuration.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">How Themes Affect Charts</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    MudBlazor's <code>MudThemeProvider</code> exposes CSS variables like <code>--mud-palette-primary</code> that the entire application uses. When you define a custom <code>MudTheme</code> with <code>PaletteLight</code> and <code>PaletteDark</code>, charts react to theme changes without additional configuration.
+</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    There are two ways to connect chart colors to your theme:
+</MudText>
+<MudList T="string" Dense="true">
+    <MudListItem T="string"><b>Automatic</b> — Charts inherit default colors from the active MudBlazor theme palette. Toggle dark/light mode and chart backgrounds, legends, and default series colors adapt.</MudListItem>
+    <MudListItem T="string"><b>Explicit via ChartPalette</b> — Use <code>ChartOptions.ChartPalette</code> to set specific brand colors. Swap the palette array when the theme changes for full control.</MudListItem>
+</MudList>
+
+@* === Dark/Light Mode === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Dark/Light Mode Switching</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Use the dark/light toggle in the app bar (top-right) to see how this chart reacts. The chart uses default theme palette colors which automatically adapt.
+</MudText>
+
+<MudBlazor.Charts.Components.Examples.CrossCutting.ThemeSwitchExample />
+
+@* === Brand Palette === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Brand Palette Configuration</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Use <code>ChartOptions.ChartPalette</code> to explicitly set chart colors matching your brand. This overrides the default theme-derived colors and gives you pixel-perfect control.
+</MudText>
+
+<MudBlazor.Charts.Components.Examples.CrossCutting.BrandPaletteExample />
+
+@* === Creating a Reusable Theme Configuration === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Creating a Reusable Theme Configuration</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    For consistency across your application, define chart palettes as shared constants:
+</MudText>
+
+<MudPaper Class="pa-3 mb-4" Elevation="0" Style="background-color: var(--mud-palette-background-gray);">
+    <pre><code>// ChartThemes.cs — reusable palette definitions
+public static class ChartThemes
+{
+    public static readonly ChartOptions Corporate = new()
+    {
+        ChartPalette = new[] { "#1565C0", "#1E88E5", "#42A5F5", "#90CAF9", "#BBDEFB" },
+        YAxisTicks = 5
+    };
+
+    public static readonly ChartOptions CorporateDark = new()
+    {
+        ChartPalette = new[] { "#42A5F5", "#64B5F6", "#90CAF9", "#BBDEFB", "#E3F2FD" },
+        YAxisTicks = 5
+    };
+}
+
+// Usage in a component:
+// &lt;MudChart ChartOptions="@@(isDark ? ChartThemes.CorporateDark : ChartThemes.Corporate)" ... /&gt;</code></pre>
+</MudPaper>
+
+@* === CSS Variables Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">MudBlazor CSS Variables Reference</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    These CSS variables are set by <code>MudThemeProvider</code> and affect chart rendering:
+</MudText>
+
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>CSS Variable</th>
+            <th>Affects</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>--mud-palette-primary</code></td><td>Default first series color</td><td>Primary theme color</td></tr>
+        <tr><td><code>--mud-palette-secondary</code></td><td>Default second series color</td><td>Secondary theme color</td></tr>
+        <tr><td><code>--mud-palette-tertiary</code></td><td>Default third series color</td><td>Tertiary theme color</td></tr>
+        <tr><td><code>--mud-palette-text-primary</code></td><td>Axis labels, legend text</td><td>Primary text color</td></tr>
+        <tr><td><code>--mud-palette-text-secondary</code></td><td>Secondary labels</td><td>Secondary text color</td></tr>
+        <tr><td><code>--mud-palette-lines-default</code></td><td>Grid lines, axis lines</td><td>Default line color</td></tr>
+        <tr><td><code>--mud-palette-surface</code></td><td>Chart background</td><td>Surface color</td></tr>
+        <tr><td><code>--mud-palette-background</code></td><td>Page background</td><td>Background color</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+<MudAlert Severity="Severity.Info" Class="mt-4" Dense="true">
+    When you customize <code>MudTheme.PaletteLight</code> or <code>PaletteDark</code>, these CSS variables update automatically and all charts reflect the new colors.
+</MudAlert>

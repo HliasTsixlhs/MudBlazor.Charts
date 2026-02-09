@@ -1,0 +1,65 @@
+@* Verified against MudBlazor 8.x *@
+@* Demonstrates the same ChartPalette applied across multiple chart types *@
+
+<MudPaper Class="pa-4 ma-2">
+    <MudText Typo="Typo.h6">Same Palette Across Chart Types</MudText>
+    <MudText Typo="Typo.body2" Class="mb-4">
+        A single <code>ChartOptions.ChartPalette</code> applied to Bar, Pie, and Line charts for brand consistency.
+    </MudText>
+
+    <MudGrid>
+        <MudItem xs="12" md="4">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Bar Chart</MudText>
+            <MudChart ChartType="ChartType.Bar"
+                      ChartSeries="@_barSeries"
+                      XAxisLabels="@_labels"
+                      Width="100%"
+                      Height="200px"
+                      ChartOptions="@_sharedOptions" />
+        </MudItem>
+
+        <MudItem xs="12" md="4">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Pie Chart</MudText>
+            <MudChart ChartType="ChartType.Pie"
+                      InputData="@_pieData"
+                      InputLabels="@_labels"
+                      Width="100%"
+                      Height="200px"
+                      ChartOptions="@_sharedOptions" />
+        </MudItem>
+
+        <MudItem xs="12" md="4">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Line Chart</MudText>
+            <MudChart ChartType="ChartType.Line"
+                      ChartSeries="@_lineSeries"
+                      XAxisLabels="@_labels"
+                      Width="100%"
+                      Height="200px"
+                      ChartOptions="@_sharedOptions" />
+        </MudItem>
+    </MudGrid>
+</MudPaper>
+
+@code {
+    // One palette, three chart types — brand consistency
+    private readonly ChartOptions _sharedOptions = new()
+    {
+        ChartPalette = new[] { "#6A1B9A", "#AB47BC", "#CE93D8", "#E1BEE7" }
+    };
+
+    private readonly string[] _labels = { "Alpha", "Beta", "Gamma", "Delta" };
+
+    private readonly List<ChartSeries> _barSeries = new()
+    {
+        new ChartSeries { Name = "Series 1", Data = new double[] { 40, 60, 35, 80 } },
+        new ChartSeries { Name = "Series 2", Data = new double[] { 55, 45, 70, 50 } }
+    };
+
+    private readonly double[] _pieData = { 40, 30, 20, 10 };
+
+    private readonly List<ChartSeries> _lineSeries = new()
+    {
+        new ChartSeries { Name = "Trend A", Data = new double[] { 30, 50, 45, 70 } },
+        new ChartSeries { Name = "Trend B", Data = new double[] { 20, 35, 55, 40 } }
+    };
+}

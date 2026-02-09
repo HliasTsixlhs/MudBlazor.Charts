@@ -1,0 +1,12 @@
+/* _content/MudBlazor.Charts/Components/Examples/CrossCutting/GlobalCssOverrideExample.razor.rz.scp.css */
+/* Target: Bar chart series — rounded corners and opacity */
+/* MudBlazor class: .mud-chart-serie */
+[b-epxq9bzadf] .custom-chart-container .mud-chart-serie {
+    opacity: 0.85;
+    rx: 4;
+}
+
+/* Target: Legend text — bolder weight */
+[b-epxq9bzadf] .custom-chart-container .mud-chart-legend-item text {
+    font-weight: 600;
+}

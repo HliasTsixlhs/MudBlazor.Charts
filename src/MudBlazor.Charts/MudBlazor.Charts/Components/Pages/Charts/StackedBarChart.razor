@@ -1,0 +1,56 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/stackedbar"
+@rendermode InteractiveAuto
+
+<PageTitle>Stacked Bar Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Stacked Bar Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor Stacked Bar charts — width ratios, per-series colors, annotations via CustomGraphics, and axis configuration.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudChart</code> with <code>ChartType.StackedBar</code> renders stacked horizontal bars. Each series stacks on top of the previous one. Control the bar width ratio and apply standard axis chart options.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal stacked bar chart example will be added in Epic 7.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartType</code></td><td><code>ChartType</code></td><td><code>—</code></td><td>Set to <code>ChartType.StackedBar</code></td></tr>
+        <tr><td><code>ChartSeries</code></td><td><code>List&lt;ChartSeries&gt;</code></td><td><code>null</code></td><td>Data series (each series stacks on previous)</td></tr>
+        <tr><td><code>XAxisLabels</code></td><td><code>string[]</code></td><td><code>null</code></td><td>Labels displayed on the X axis</td></tr>
+        <tr><td><code>StackedBarWidthRatio</code></td><td><code>double</code></td><td><code>0.8</code></td><td>Width ratio of bars (0.1-1.0)</td></tr>
+        <tr><td><code>ChartOptions</code></td><td><code>ChartOptions</code></td><td><code>new()</code></td><td>Shared chart options</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Width Ratios === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Width Ratios</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">StackedBarWidthRatio comparison examples will be added in Epic 7.</MudText>
+
+@* === Color Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Color Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Per-series color assignment examples will be added in Epic 7.</MudText>
+
+@* === Annotations === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Annotations (CustomGraphics)</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">SVG text annotations via CustomGraphics examples will be added in Epic 7.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 7.</MudText>

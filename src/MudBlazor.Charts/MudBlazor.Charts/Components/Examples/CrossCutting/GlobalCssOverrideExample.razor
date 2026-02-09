@@ -1,0 +1,64 @@
+@* Verified against MudBlazor 8.x *@
+@* Demonstrates ::deep CSS override pattern for MudBlazor chart elements *@
+
+<MudPaper Class="pa-4 ma-2">
+    <MudText Typo="Typo.h6">::deep CSS Override Pattern</MudText>
+    <MudText Typo="Typo.body2" Class="mb-4">
+        Use <code>::deep</code> in component-scoped CSS to target MudBlazor's rendered SVG elements.
+        Below: the left chart uses default styling, the right uses CSS overrides.
+    </MudText>
+
+    <MudGrid>
+        <MudItem xs="12" md="6">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Default Styling</MudText>
+            <MudChart ChartType="ChartType.Bar"
+                      ChartSeries="@_series"
+                      XAxisLabels="@_labels"
+                      Width="100%"
+                      Height="250px" />
+        </MudItem>
+
+        <MudItem xs="12" md="6">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">With CSS Overrides</MudText>
+            <div class="custom-chart-container">
+                <MudChart ChartType="ChartType.Bar"
+                          ChartSeries="@_series"
+                          XAxisLabels="@_labels"
+                          Width="100%"
+                          Height="250px" />
+            </div>
+        </MudItem>
+    </MudGrid>
+
+    <MudText Typo="Typo.subtitle2" Class="mt-6 mb-2">CSS Used:</MudText>
+    <MudPaper Class="pa-3" Elevation="0" Style="background-color: var(--mud-palette-background-gray);">
+        <pre><code>/* Component-scoped CSS file (.razor.css) */
+
+/* Target: Bar chart series fill color */
+/* MudBlazor class: .mud-chart-serie */
+::deep .custom-chart-container .mud-chart-serie {
+    opacity: 0.85;
+    rx: 4;  /* rounded corners on bars */
+}
+
+/* Target: Legend text styling */
+::deep .custom-chart-container .mud-chart-legend-item text {
+    font-weight: 600;
+}</code></pre>
+    </MudPaper>
+
+    <MudAlert Severity="Severity.Warning" Class="mt-4" Dense="true">
+        CSS overrides target MudBlazor's <em>rendered</em> SVG output. These selectors may change between MudBlazor versions.
+        Always prefer C# properties when available; use CSS only for customizations not exposed via the API.
+    </MudAlert>
+</MudPaper>
+
+@code {
+    private readonly List<ChartSeries> _series = new()
+    {
+        new ChartSeries { Name = "Actual", Data = new double[] { 85, 92, 78, 95 } },
+        new ChartSeries { Name = "Target", Data = new double[] { 90, 90, 90, 90 } }
+    };
+
+    private readonly string[] _labels = { "Q1", "Q2", "Q3", "Q4" };
+}

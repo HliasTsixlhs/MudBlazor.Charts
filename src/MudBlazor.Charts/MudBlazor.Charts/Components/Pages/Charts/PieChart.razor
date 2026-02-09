@@ -1,0 +1,58 @@
+@* Verified against MudBlazor 8.x *@
+@page "/charts/pie"
+@rendermode InteractiveAuto
+
+<PageTitle>Pie Chart - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">Pie Chart Customization</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    Customize MudBlazor Pie charts — segment colors, legend positioning, hover effects, and CSS overrides.
+</MudText>
+
+@* === Overview === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Overview</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    The <code>MudChart</code> with <code>ChartType.Pie</code> renders SVG circle segments. Unlike axis charts, pie charts use <code>InputData</code> (double array) and <code>InputLabels</code> (string array) instead of <code>ChartSeries</code>.
+</MudText>
+
+@* === Basic Setup === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Basic Setup</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">A minimal pie chart example will be added in Epic 5.</MudText>
+
+@* === Property Reference === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Property Reference</MudText>
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartType</code></td><td><code>ChartType</code></td><td><code>—</code></td><td>Set to <code>ChartType.Pie</code></td></tr>
+        <tr><td><code>InputData</code></td><td><code>double[]</code></td><td><code>null</code></td><td>Data values for each segment</td></tr>
+        <tr><td><code>InputLabels</code></td><td><code>string[]</code></td><td><code>null</code></td><td>Labels for each segment</td></tr>
+        <tr><td><code>LegendPosition</code></td><td><code>Position</code></td><td><code>Bottom</code></td><td>Legend position: Top, Bottom, Left, Right</td></tr>
+        <tr><td><code>Width</code></td><td><code>string</code></td><td><code>"80%"</code></td><td>Chart width (CSS value)</td></tr>
+        <tr><td><code>Height</code></td><td><code>string</code></td><td><code>"350px"</code></td><td>Chart height (CSS value)</td></tr>
+        <tr><td><code>SelectedIndex</code></td><td><code>int</code></td><td><code>-1</code></td><td>Index of selected segment</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Color Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Color Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Custom segment color examples will be added in Epic 5.</MudText>
+
+@* === Legend Customization === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Legend Customization</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Legend position and styling examples will be added in Epic 5.</MudText>
+
+@* === CSS Overrides === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">CSS Overrides</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Hover effect and SVG path styling examples will be added in Epic 5.</MudText>
+
+@* === Complete Examples === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Complete Examples</MudText>
+<MudText Typo="Typo.body2" Class="mb-4">Full production-ready examples will be added in Epic 5.</MudText>

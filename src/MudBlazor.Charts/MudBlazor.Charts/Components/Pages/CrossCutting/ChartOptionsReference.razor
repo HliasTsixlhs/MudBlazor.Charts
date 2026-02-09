@@ -1,0 +1,145 @@
+@* Verified against MudBlazor 8.x *@
+@page "/topics/chartoptions-reference"
+@rendermode InteractiveAuto
+
+<PageTitle>ChartOptions Reference - MudBlazor Charts Guide</PageTitle>
+
+<MudText Typo="Typo.h3" GutterBottom="true">ChartOptions Reference</MudText>
+<MudText Typo="Typo.body1" Class="mb-6">
+    A complete reference of all shared <code>ChartOptions</code> and <code>AxisChartOptions</code> properties that apply across multiple MudBlazor chart types.
+</MudText>
+
+@* === ChartOptions === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">ChartOptions Properties</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    <code>ChartOptions</code> is the base configuration class shared by all chart types. Set it via the <code>ChartOptions</code> parameter.
+</MudText>
+
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>ChartPalette</code></td><td><code>string[]</code></td><td>Theme colors</td><td>Array of hex color strings for series/segments. Overrides theme palette.</td></tr>
+        <tr><td><code>YAxisTicks</code></td><td><code>int</code></td><td><code>5</code></td><td>Number of Y-axis tick marks (horizontal grid lines).</td></tr>
+        <tr><td><code>MaxNumYAxisTicks</code></td><td><code>int</code></td><td><code>20</code></td><td>Maximum number of Y-axis ticks to prevent overcrowding.</td></tr>
+        <tr><td><code>YAxisLines</code></td><td><code>bool</code></td><td><code>true</code></td><td>Show horizontal grid lines at Y-axis ticks.</td></tr>
+        <tr><td><code>XAxisLines</code></td><td><code>bool</code></td><td><code>false</code></td><td>Show vertical grid lines at X-axis labels.</td></tr>
+        <tr><td><code>YAxisRequireZeroPoint</code></td><td><code>bool</code></td><td><code>true</code></td><td>Force Y-axis to include zero, even if all data values are positive.</td></tr>
+        <tr><td><code>YAxisFormat</code></td><td><code>string?</code></td><td><code>null</code></td><td>Format string for Y-axis values (e.g. <code>"c2"</code> for currency, <code>"p0"</code> for percentage).</td></tr>
+        <tr><td><code>LineStrokeWidth</code></td><td><code>double</code></td><td><code>3</code></td><td>Stroke width for line charts (1-10).</td></tr>
+        <tr><td><code>InterpolationOption</code></td><td><code>InterpolationOption</code></td><td><code>Straight</code></td><td>Line interpolation: Straight, NaturalSpline, EndSlope, Periodic.</td></tr>
+        <tr><td><code>ShowLegend</code></td><td><code>bool</code></td><td><code>true</code></td><td>Show or hide the chart legend.</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === AxisChartOptions === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">AxisChartOptions Properties</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    <code>AxisChartOptions</code> provides additional configuration for axis-based charts (Bar, Line, StackedBar). Access via <code>ChartOptions.AxisChartOptions</code>.
+</MudText>
+
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Type</th>
+            <th>Default</th>
+            <th>Description</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr><td><code>XAxisLabelRotation</code></td><td><code>double</code></td><td><code>0</code></td><td>Rotation angle (degrees) for X-axis labels. Range: 0-90.</td></tr>
+        <tr><td><code>MatchBoundsToSize</code></td><td><code>bool</code></td><td><code>false</code></td><td>Adjust chart bounds to fit the available space.</td></tr>
+    </tbody>
+</MudSimpleTable>
+
+@* === Chart Type Support Matrix === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Chart Type Support Matrix</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    Not all options apply to all chart types. This matrix shows which properties are relevant:
+</MudText>
+
+<MudSimpleTable Elevation="0" Bordered="true" Dense="true">
+    <thead>
+        <tr>
+            <th>Property</th>
+            <th>Bar</th>
+            <th>Line</th>
+            <th>Pie</th>
+            <th>Donut</th>
+            <th>StackedBar</th>
+            <th>HeatMap</th>
+            <th>Sankey</th>
+            <th>TimeSeries</th>
+        </tr>
+    </thead>
+    <tbody>
+        <tr>
+            <td><code>ChartPalette</code></td>
+            <td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>YAxisTicks</code></td>
+            <td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>YAxisLines</code></td>
+            <td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>XAxisLines</code></td>
+            <td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>YAxisFormat</code></td>
+            <td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>InterpolationOption</code></td>
+            <td>—</td><td>Yes</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>LineStrokeWidth</code></td>
+            <td>—</td><td>Yes</td><td>—</td><td>—</td><td>—</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+        <tr>
+            <td><code>XAxisLabelRotation</code></td>
+            <td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td><td>—</td><td>—</td><td>—</td>
+        </tr>
+        <tr>
+            <td><code>ShowLegend</code></td>
+            <td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>Yes</td><td>—</td><td>—</td><td>Yes</td>
+        </tr>
+    </tbody>
+</MudSimpleTable>
+
+<MudAlert Severity="Severity.Info" Class="mt-4" Dense="true">
+    "—" means the property exists but has no effect on that chart type. Setting it won't cause errors.
+</MudAlert>
+
+@* === Cross-Chart Palette Example === *@
+<MudText Typo="Typo.h4" Class="mt-8 mb-4">Cross-Chart Palette Example</MudText>
+<MudText Typo="Typo.body1" Class="mb-4">
+    One <code>ChartPalette</code> applied to three chart types. Share a single <code>ChartOptions</code> instance for brand consistency:
+</MudText>
+
+<MudBlazor.Charts.Components.Examples.CrossCutting.CrossChartPaletteExample />
+
+<MudText Typo="Typo.subtitle2" Class="mt-6 mb-2">Usage Pattern</MudText>
+<MudPaper Class="pa-3 mb-4" Elevation="0" Style="background-color: var(--mud-palette-background-gray);">
+    <pre><code>// Share one ChartOptions instance across multiple charts
+private readonly ChartOptions _sharedOptions = new()
+{
+    ChartPalette = new[] { "#6A1B9A", "#AB47BC", "#CE93D8", "#E1BEE7" }
+};
+
+&lt;MudChart ChartType="ChartType.Bar" ChartOptions="@@_sharedOptions" ... /&gt;
+&lt;MudChart ChartType="ChartType.Pie" ChartOptions="@@_sharedOptions" ... /&gt;
+&lt;MudChart ChartType="ChartType.Line" ChartOptions="@@_sharedOptions" ... /&gt;</code></pre>
+</MudPaper>

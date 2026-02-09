@@ -1,0 +1,54 @@
+@* Verified against MudBlazor 8.x *@
+@* Demonstrates custom brand palettes applied to charts via ChartOptions.ChartPalette *@
+
+<MudPaper Class="pa-4 ma-2">
+    <MudText Typo="Typo.h6">Brand Palette: Custom Chart Colors</MudText>
+    <MudText Typo="Typo.body2" Class="mb-4">
+        Use <code>ChartOptions.ChartPalette</code> to apply your brand colors to any chart.
+        Each color in the palette maps to a series in order.
+    </MudText>
+
+    <MudGrid>
+        <MudItem xs="12" md="6">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Corporate Blue Palette</MudText>
+            <MudChart ChartType="ChartType.Donut"
+                      InputData="@_data"
+                      InputLabels="@_labels"
+                      Width="100%"
+                      Height="250px"
+                      ChartOptions="@_corporateOptions" />
+        </MudItem>
+
+        <MudItem xs="12" md="6">
+            <MudText Typo="Typo.subtitle2" Class="mb-2">Warm Sunset Palette</MudText>
+            <MudChart ChartType="ChartType.Donut"
+                      InputData="@_data"
+                      InputLabels="@_labels"
+                      Width="100%"
+                      Height="250px"
+                      ChartOptions="@_sunsetOptions" />
+        </MudItem>
+    </MudGrid>
+
+    <MudAlert Severity="Severity.Info" Class="mt-4" Dense="true">
+        <code>ChartPalette</code> accepts an array of hex color strings. The palette applies to series/segments in order.
+        If you have more series than palette colors, colors will cycle.
+    </MudAlert>
+</MudPaper>
+
+@code {
+    private readonly double[] _data = { 35, 25, 20, 15, 5 };
+    private readonly string[] _labels = { "Product A", "Product B", "Product C", "Product D", "Other" };
+
+    // Corporate blue palette — professional, cool tones
+    private readonly ChartOptions _corporateOptions = new()
+    {
+        ChartPalette = new[] { "#1565C0", "#1E88E5", "#42A5F5", "#90CAF9", "#BBDEFB" }
+    };
+
+    // Warm sunset palette — vibrant, warm tones
+    private readonly ChartOptions _sunsetOptions = new()
+    {
+        ChartPalette = new[] { "#E65100", "#F57C00", "#FFB300", "#FFF176", "#FFEE58" }
+    };
+}
